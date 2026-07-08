@@ -1,0 +1,61 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-slate-50 text-slate-900 antialiased;
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-heading;
+  }
+  * {
+    @apply border-slate-200;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-600 text-white px-6 py-2.5 rounded-xl font-bold text-sm
+           hover:bg-blue-700 transition-all focus:ring-2
+           focus:ring-blue-500 focus:ring-offset-2 shadow-md shadow-blue-500/15;
+  }
+  .btn-secondary {
+    @apply bg-white text-blue-600 border border-blue-200 px-6 py-2.5
+           rounded-xl font-bold text-sm hover:bg-blue-50 transition-all;
+  }
+  .card {
+    @apply bg-white rounded-2xl shadow-sm p-6 border border-slate-200;
+  }
+  .input-field {
+    @apply w-full px-4 py-2.5 border border-slate-200 rounded-xl text-sm
+           focus:ring-2 focus:ring-blue-500 focus:border-blue-500 outline-none bg-slate-50;
+  }
+}
+
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom scrollbar for sidebar */
+aside::-webkit-scrollbar {
+  width: 4px;
+}
+aside::-webkit-scrollbar-track {
+  background: transparent;
+}
+aside::-webkit-scrollbar-thumb {
+  background: rgba(255,255,255,0.15);
+  border-radius: 999px;
+}
+
+/* Page transition animation */
+main {
+  animation: fadeIn 0.25s ease-out;
+}
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
