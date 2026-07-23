@@ -10,7 +10,7 @@ const tabs = ['Overview', 'Important Dates', 'How to Apply', 'Selection Process'
 export default function JobDetailsPage() {
   const { id } = useParams()
   const { job, loading, error } = useJob(id)
-  const { savedJobs, toggleSaveJob } = useApp()
+  const { user, savedJobs, toggleSaveJob } = useApp()
   const [activeTab, setActiveTab] = useState('Overview')
   const isSaved = savedJobs.includes(id)
 
