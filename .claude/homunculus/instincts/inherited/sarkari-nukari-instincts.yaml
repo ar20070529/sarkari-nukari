@@ -1,0 +1,338 @@
+# Instincts generated from https://github.com/ar20070529/sarkari-nukari
+# Generated: 2026-07-23T08:29:48.868Z
+# Version: 2.0
+# NOTE: This file supplements (does not replace) any existing curated instincts.
+# High-confidence manually curated instincts should be preserved alongside these.
+
+---
+id: sarkari-nukari-commit-length
+trigger: "when writing a commit message"
+confidence: 0.6
+domain: git
+source: repo-analysis
+source_repo: https://github.com/ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Commit Length
+
+## Action
+
+Write moderate-length commit messages (~78 characters)
+
+## Evidence
+
+- Average commit message length: 78 chars
+- Based on 1 commits
+
+---
+id: sarkari-nukari-naming-files
+trigger: "when creating a new file"
+confidence: 0.8
+domain: code-style
+source: repo-analysis
+source_repo: https://github.com/ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Naming Files
+
+## Action
+
+Use snake_case naming convention
+
+## Evidence
+
+- Analyzed file naming patterns in repository
+- Dominant pattern: snake_case
+
+---
+id: sarkari-nukari-import-relative
+trigger: "when importing modules"
+confidence: 0.75
+domain: code-style
+source: repo-analysis
+source_repo: https://github.com/ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Import Relative
+
+## Action
+
+Use relative imports for project files
+
+## Evidence
+
+- Import analysis shows relative import pattern
+- Example: import { x } from '../lib/x'
+
+---
+id: sarkari-nukari-export-style
+trigger: "when exporting from a module"
+confidence: 0.7
+domain: code-style
+source: repo-analysis
+source_repo: https://github.com/ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Export Style
+
+## Action
+
+Prefer named exports
+
+## Evidence
+
+- Export pattern analysis
+- Dominant style: named
+
+---
+id: sarkari-nukari-test-separate
+trigger: "when writing tests"
+confidence: 0.8
+domain: testing
+source: repo-analysis
+source_repo: https://github.com/ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Test Separate
+
+## Action
+
+Place tests in the tests/ or __tests__/ directory, mirroring src structure
+
+## Evidence
+
+- Separate test directory pattern detected
+- Tests live in dedicated test folders
+
+---
+id: sarkari-nukari-test-naming
+trigger: "when creating a test file"
+confidence: 0.85
+domain: testing
+source: repo-analysis
+source_repo: https://github.com/ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Test Naming
+
+## Action
+
+Name test files using the pattern: *.test.ts
+
+## Evidence
+
+- File pattern: *.test.ts
+- Consistent across test files
+
+---
+id: sarkari-nukari-instinct-file-naming
+trigger: "When creating a new source file"
+confidence: 0.9
+domain: code-style
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct File Naming
+
+## Action
+
+Name the file using snake_case
+
+## Evidence
+
+- Pattern in namingConventions.files
+
+---
+id: sarkari-nukari-instinct-function-naming
+trigger: "When defining a new function"
+confidence: 0.9
+domain: code-style
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Function Naming
+
+## Action
+
+Name the function using camelCase
+
+## Evidence
+
+- Pattern in namingConventions.functions
+
+---
+id: sarkari-nukari-instinct-class-naming
+trigger: "When defining a new class"
+confidence: 0.9
+domain: code-style
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Class Naming
+
+## Action
+
+Name the class using PascalCase
+
+## Evidence
+
+- Pattern in namingConventions.classes
+
+---
+id: sarkari-nukari-instinct-constant-naming
+trigger: "When defining a constant"
+confidence: 0.9
+domain: code-style
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Constant Naming
+
+## Action
+
+Name the constant using SCREAMING_SNAKE_CASE
+
+## Evidence
+
+- Pattern in namingConventions.constants
+
+---
+id: sarkari-nukari-instinct-import-style
+trigger: "When importing modules within the project"
+confidence: 0.8
+domain: code-style
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Import Style
+
+## Action
+
+Use relative imports
+
+## Evidence
+
+- Pattern in importStyle
+
+---
+id: sarkari-nukari-instinct-export-style
+trigger: "When exporting modules or functions"
+confidence: 0.8
+domain: code-style
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Export Style
+
+## Action
+
+Use named exports
+
+## Evidence
+
+- Pattern in exportStyle
+
+---
+id: sarkari-nukari-instinct-test-file-location
+trigger: "When adding new test files"
+confidence: 0.8
+domain: testing
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Test File Location
+
+## Action
+
+Place test files in the separate 'tests' folder
+
+## Evidence
+
+- Pattern in folderStructure.testLocation
+- Common folder 'tests'
+
+---
+id: sarkari-nukari-instinct-test-file-pattern
+trigger: "When naming a test file"
+confidence: 0.9
+domain: testing
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Test File Pattern
+
+## Action
+
+Use the '*.test.ts' naming convention
+
+## Evidence
+
+- Pattern in testing.filePattern
+
+---
+id: sarkari-nukari-instinct-test-type
+trigger: "When writing tests"
+confidence: 0.7
+domain: testing
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Test Type
+
+## Action
+
+Focus on unit tests
+
+## Evidence
+
+- Pattern in testing.testTypes
+
+---
+id: sarkari-nukari-instinct-commit-format
+trigger: "When writing a commit message"
+confidence: 0.8
+domain: git
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Commit Format
+
+## Action
+
+Use a freeform message without a required prefix
+
+## Evidence
+
+- Pattern in commits.type
+- No prefixes in commits.prefixes
+- Example commit
+
+---
+id: sarkari-nukari-instinct-commit-length
+trigger: "When composing a commit message"
+confidence: 0.7
+domain: git
+source: repo-analysis
+source_repo: ar20070529/sarkari-nukari
+---
+
+# Sarkari Nukari Instinct Commit Length
+
+## Action
+
+Write a descriptive message, averaging around 78 characters
+
+## Evidence
+
+- Pattern in commits.averageLength
+
