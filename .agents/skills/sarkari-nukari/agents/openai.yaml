@@ -1,0 +1,6 @@
+interface:
+  display_name: "Sarkari Nukari"
+  short_description: "Repo-specific patterns and workflows for sarkari-nukari"
+  default_prompt: "Use the sarkari-nukari repo skill to follow existing architecture, testing, and workflow conventions."
+policy:
+  allow_implicit_invocation: true
